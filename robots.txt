@@ -1,6 +1,33 @@
 User-agent: *
 Allow: /
 
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
 Sitemap: https://bundang.hprinter.co.kr/sitemap.xml
 
 #DaumWebMasterTool:06edafe27c41633b49610a42e10bc93de2a380244d4d849014879cda0586a353:ubzIveTGtsxhBV8rQHuYmA==
